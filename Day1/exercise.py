@@ -1,4 +1,4 @@
-# Day 1  task: Read temperature readings from a CSV file and find the minimum value
+# Day 1  exercise: Read temperature readings from a CSV file and find the minimum value
 
 import csv
 
@@ -14,5 +14,7 @@ with open("./industrial-motor-vibration-and-temperature-failure-telemetry-v1-csv
         temperature.append(temp) #From the interation always append the value of the rated_kw
 
 # Perform Calculations 
-print(min(temperature))
-print(temperature)
+print(min(temperature)) #minimum value of the temperature readings
+print(max(temperature)) #maximum value of the temperature readings
+print(sum(temperature)/len(temperature)) #average value of the temperature readings
+# print(temperature)
