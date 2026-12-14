@@ -1,0 +1,29 @@
+id,asset_tag,production_line,driven_load,rated_kw,vibration_alarm_mm_s,commissioned_on
+1,MTR-1698,Line 2,centrifugal pump,55,3.7,2019-12-12
+2,MTR-9828,Line 2,mixer,22,4.3,2014-04-07
+3,MTR-3920,Line 4,belt conveyor,7.5,3.4,2017-02-19
+4,MTR-2807,Line 3,fan,7.5,3.5,2020-06-03
+5,MTR-3368,Line 2,mixer,7.5,4.1,2022-07-18
+6,MTR-5257,Line 2,fan,15,3.6,2016-07-26
+7,MTR-5506,Line 4,screw compressor,15,3.8,2016-10-24
+8,MTR-4479,Line 1,fan,37,4.0,2012-06-27
+9,MTR-1281,Line 4,belt conveyor,22,3.9,2023-05-28
+10,MTR-1010,Line 1,belt conveyor,15,4.5,2015-05-28
+11,MTR-5046,Line 1,belt conveyor,37,3.2,2013-10-01
+12,MTR-8191,Line 2,fan,7.5,4.2,2015-10-30
+13,MTR-4956,Line 4,centrifugal pump,15,3.7,2018-03-30
+14,MTR-0599,Line 3,centrifugal pump,22,4.1,2021-04-06
+15,MTR-5738,Line 1,mixer,7.5,4.2,2021-05-27
+16,MTR-3906,Line 1,screw compressor,15,3.9,2017-11-06
+17,MTR-2937,Utilities,fan,37,4.3,2017-06-24
+18,MTR-2495,Line 2,belt conveyor,15,3.9,2016-06-05
+19,MTR-7776,Line 2,screw compressor,22,3.8,2021-09-26
+20,MTR-4428,Utilities,belt conveyor,37,3.4,2014-02-11
+21,MTR-9340,Utilities,screw compressor,37,4.4,2023-12-19
+22,MTR-1218,Line 1,fan,7.5,4.2,2014-01-23
+23,MTR-4202,Line 2,screw compressor,55,4.1,2023-07-05
+24,MTR-8889,Utilities,screw compressor,55,3.7,2021-07-05
+25,MTR-5358,Line 2,fan,7.5,3.3,2015-06-30
+26,MTR-9542,Line 3,belt conveyor,55,4.2,2020-08-22
+27,MTR-0750,Line 1,screw compressor,7.5,3.9,2017-08-28
+28,MTR-7652,Line 2,belt conveyor,15,3.5,2017-08-05
