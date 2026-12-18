@@ -1,7 +1,7 @@
 import pandas as pd
 
 # 1. Read the CSV
-df = pd.read_csv("data/machine_log.csv")
+df = pd.read_csv("./machine_log.csv")
 
 # 2. Convert timestamp to datetime
 df["timestamp"] = pd.to_datetime(df["timestamp"])
