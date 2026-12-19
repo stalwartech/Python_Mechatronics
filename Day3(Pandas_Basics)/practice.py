@@ -1,6 +1,6 @@
 import pandas as pd 
 
-df = pd.read_csv("./machineTest.csv") # Read from the CSV file 
+df = pd.read_csv("Day3(Pandas_Basics)/machineTest.csv") # Read from the CSV file 
 
 #---------------------Exploring of the dataset---------------------
 
