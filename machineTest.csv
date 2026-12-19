@@ -1,0 +1,19 @@
+machine_id,timestamp,run_id,state,temperature_c,vibration_mm_s,rpm,current_a,condition
+M01,2026-12-18 09:00:00,RUN01,Idle,28,0.4,0,0.8,normal
+M01,2026-12-18 09:00:10,RUN01,Idle,28.2,0.5,0,0.8,normal
+M01,2026-12-18 09:00:20,RUN01,Normal,31,1.2,1200,3.2,normal
+M01,2026-12-18 09:00:30,RUN01,Normal,32,1.3,1200,3.3,normal
+M01,2026-12-18 09:00:40,RUN01,Normal,,1.4,1200,3.4,normal
+M01,2026-12-18 09:00:50,RUN01,Normal,34,1.5,1200,3.5,normal
+M01,2026-12-18 09:01:00,RUN01,Normal,35,1.6,1200,3.6,normal
+M01,2026-12-18 09:01:00,RUN01,Normal,36,1.8,1200,3.7,normal
+M01,2026-12-18 09:01:10,RUN01,Normal,37,1.7,1200,3.8,normal
+M01,2026-12-18 09:01:20,RUN01,Heavy Load,42,2.4,1800,5.1,normal
+M01,2026-12-18 09:01:30,RUN01,Heavy Load,44,2.6,1800,5.3,normal
+M01,2026-12-18 09:01:40,RUN01,Heavy Load,46,2.8,1800,5.5,normal
+M01,2026-12-18 09:01:50,RUN01,Heavy Load,49,5.8,1800,6.2,suspected_imbalance
+M01,2026-12-18 09:02:00,RUN01,Heavy Load,51,6.2,1800,6.4,suspected_imbalance
+M01,2026-12-18 09:02:10,RUN01,Heavy Load,53,6.5,1800,6.7,suspected_imbalance
+M01,2026-12-18 09:02:20,RUN01,Heavy Load,55,6.8,1800,6.9,suspected_imbalance
+M01,2026-12-18 09:02:30,RUN01,Normal,47,2.0,1200,4.0,normal
+M01,2026-12-18 09:02:40,RUN01,Normal,45,1.7,1200,3.8,normal

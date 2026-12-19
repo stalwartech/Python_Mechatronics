@@ -48,7 +48,7 @@ df["temperature_c"] = df["temperature_c"].interpolate(
 )
 
 # 9. Save the cleaned dataset
-df.to_csv("data/cleaned_machine_log.csv")
+df.to_csv("./cleaned_machine_log.csv")
 
 # 10. Print the data-quality report
 print("DATA QUALITY REPORT")
