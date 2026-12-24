@@ -43,10 +43,20 @@ for feature in ["temperature", "vibration", "current"]:
 feature_means = df.groupby("condition")[["temperature", "vibration", "current"]].mean()
 mean_differences = (feature_means.loc["abnormal"] - feature_means.loc["normal"]).abs()
 largest_absolute_change = mean_differences.idxmax()
+relative_changes = (
+    mean_differences
+    / feature_means.loc["normal"].abs()
+    * 100
+)
+largest_relative_change = relative_changes.idxmax()
 
 print("\nMean values for each feature:")
 print(feature_means)
 print(f"The feature with the largest absolute mean change is {largest_absolute_change}.")
+print(
+    f"The feature with the largest relative mean change is "
+    f"{largest_relative_change} ({relative_changes.loc[largest_relative_change]:.1f}%)."
+)
 
 # Does the 120°C measurement distort the abnormal mean?
 with_extreme = abnormal_behaviour["temperature"]
