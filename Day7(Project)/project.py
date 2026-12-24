@@ -1,0 +1,1 @@
+# Project for Day 7: Anomaly Detection in Sensor Data from a real motor 
